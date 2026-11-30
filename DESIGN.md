@@ -81,3 +81,8 @@ Colores del portal: morado profundo #2b074a, naranja #ff7b24, superficies #faf8f
 - Mantener diseño, retratos, descripciones y estilo responsive existentes.
 - Métricas del hero: +200M USD procesados y +300 clientes, incluidos contadores animados.
 - Julio César Zeballos: Presidente. Nicolás Zeballos: Director Ejecutivo. María Marleni Becerra conserva Gerente Comercial.
+
+
+## Visibilidad temporal — 2026-11-30
+- Ocultar las cifras, el carrusel de empresas y los enlaces de Nosotros en escritorio y móvil.
+- Los bloques ocultos no deben dejar espacio en el inicio. La página Nosotros se conserva para su futura reactivación.

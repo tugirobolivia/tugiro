@@ -222,3 +222,9 @@ Footer (5 cols en dark bg)
 - Hero oscuro: +200M USD / procesados y +300 / clientes, con data-count 200 y 300; +20 años se conserva.
 - Tarjetas de equipo: Julio César Zeballos / Presidente; Nicolás Zeballos / Director Ejecutivo; María Marleni Becerra / Gerente Comercial.
 - Mantener tamaño, Outfit, colores naranja/morado, retratos circulares, badges, espaciado y responsive existentes.
+
+
+## Visibilidad temporal — 2026-11-30
+- Las capturas identifican el bloque de cuatro cifras y el carrusel «Empresas que operan con nosotros».
+- En el inicio, Servicios sigue a la franja de características y el pie sigue al banner final.
+- El menú y la columna Empresa del pie ocultan el enlace Nosotros. Sus URL redirigen temporalmente al inicio.
