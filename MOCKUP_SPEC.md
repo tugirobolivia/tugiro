@@ -228,3 +228,4 @@ Footer (5 cols en dark bg)
 - Las capturas identifican el bloque de cuatro cifras y el carrusel «Empresas que operan con nosotros».
 - En el inicio, Servicios sigue a la franja de características y el pie sigue al banner final.
 - El menú y la columna Empresa del pie ocultan el enlace Nosotros. Sus URL redirigen temporalmente al inicio.
+- Ocultar la llamada directa del pie y los botones «Hablar con un asesor» del menú principal, el hero y el banner final donde existan. Los enlaces «Abrir cuenta» y el correo siguen visibles.

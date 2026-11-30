@@ -86,3 +86,4 @@ Colores del portal: morado profundo #2b074a, naranja #ff7b24, superficies #faf8f
 ## Visibilidad temporal — 2026-11-30
 - Ocultar las cifras, el carrusel de empresas y los enlaces de Nosotros en escritorio y móvil.
 - Los bloques ocultos no deben dejar espacio en el inicio. La página Nosotros se conserva para su futura reactivación.
+- El teléfono del pie y los botones «Hablar con un asesor» quedan ocultos en escritorio y móvil.
